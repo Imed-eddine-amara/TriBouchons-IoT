@@ -1,9 +1,8 @@
 # Architecture IoT — Tri automatique de bouchons par vision artificielle
 
-Projet TP « Préparation à une certification IoT », FISE 3 — ISIMG Gabès, 2026–2027.
-Enseignante : Amel Lattrach.
+Un projet IoT complet qui associe mécanique, vision artificielle et communication réseau pour trier des bouchons par couleur.
 
-## Modèle (3 couches du cours)
+## Modèle (3 couches)
 
 | Couche | Rôle dans le projet |
 |--------|---------------------|
