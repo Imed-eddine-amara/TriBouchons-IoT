@@ -1,0 +1,35 @@
+# ---------- Système ----------
+.DS_Store
+Thumbs.db
+*.log
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+.env
+
+# ---------- Arduino ----------
+*.hex
+*.bin
+*.elf
+
+# ---------- Snapshot d'archive (les sources sont déjà suivies individuellement) ----------
+projet.zip
+
+# ---------- Vidéos brutes (grosses) ----------
+# Seule la démo de présentation est suivie. Les rushs peuvent être ajoutés plus tard
+# avec Git LFS (git lfs install && git lfs track "videos/**/*.mp4").
+videos/camera/**/*.mp4
+videos/capture-video/**/*.mp4
+videos/montage/**/*.mp4
+!videos/montage/demo_tri_bouchons.mp4
+
+# ---------- Éditeurs ----------
+.vscode/
+.idea/
+*.swp
+*~
