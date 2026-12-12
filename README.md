@@ -13,6 +13,26 @@ Une chaîne IoT complète qui trie des bouchons selon leur couleur (rouge, vert,
 
 ---
 
+## 🎥 Démonstration
+
+[![Voir la démonstration du tri (cliquez pour lancer la vidéo)](rapport/assets/screen.jpg)](videos/montage/demo_tri_bouchons.mp4)
+
+*Vidéo de 58 s : caméra Pi et écran de supervision OpenCV synchronisés — un bouchon rouge est détecté, analysé et poussé dans son bac par le servomoteur.*
+
+## 📸 Réalisation du prototype
+
+Photos du système réel et de la détection en direct :
+
+| Convoyeur + électronique | Écran de supervision | Détection bouchon rouge |
+|---|---|---|
+| ![photo1](rapport/assets/photo1.jpg) | ![screen](rapport/assets/screen.jpg) | ![cv_red_21](rapport/assets/cv_red_21.png) |
+
+*Gauche : le convoyeur avec l'Arduino, le pont en H et les servomoteurs. Centre : fenêtre OpenCV affichant la forme et la couleur en temps réel. Détection : le bouchon est classé « GOOD » avec une circularité de 0,995 → commande RED envoyée en MQTT.*
+
+D'autres captures d'essais sont disponibles dans le dossier [`rapport/assets/`](rapport/assets/).
+
+---
+
 ## 👥 Membres du projet / Group members
 
 Ce projet est un **travail de groupe**. Réalisé par :
