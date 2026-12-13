@@ -12,7 +12,7 @@ Une chaîne IoT complète qui trie des bouchons selon leur couleur (rouge, vert,
 
 ## 🎥 Démonstration
 
-[![Voir la démonstration du tri (cliquez pour lancer la vidéo)](rapport/assets/screen.jpg)](videos/montage/demo_tri_bouchons.mp4)
+[![Voir la démonstration du tri (cliquez pour lancer la vidéo)](rapport/assets/screen.jpg)](https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7537908332372586496?compact=1)
 
 *Vidéo de 58 s : caméra Pi et écran de supervision OpenCV synchronisés — un bouchon rouge est détecté, analysé et poussé dans son bac par le servomoteur.*
 
